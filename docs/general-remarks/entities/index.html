@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entities · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../">Home</a><a href="../" aria-current="true">General Remarks</a><a href="../../the-tags/">The Tags</a><a href="../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../">General Remarks</a></p><ul><li><a href="../markup/">First Things First: Markup</a></li><li><a href="../elements-and-tags/">Elements and Tags</a></li><li><a href="../attributes-and-their-values/">Attributes and Their Values</a></li><li><a href="../special-case-xmlid/">Special Case: @xml:id</a></li><li class="current"><a href="./" aria-current="page">Entities</a></li><li><a href="../spacing/">Spacing</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">General Remarks</a></nav>
+    <h1>Entities</h1>
+    <div class="content">
+<p>For your XML transcription to be universally readable, it needs to be encoded in a unicode character set. More specifically, the encoding used is usually either <code>encoding="ISO-8859-1"</code> or <code>encoding="UTF-8"</code>. You can find this information in the very first tag of your XML-document:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-pi">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span></code></pre>
+</div>
+</div>
+<p>In practice, this means that all characters that are not standard keyboard characters (which include letters with or without accents, numbers, and interpunction) cannot be used as characters in the transcription. Instead, symbols and other non-standard characters need to be transcribed by means of their <strong>entity reference</strong>. This entity reference consists of an opening part ('<strong>&amp;</strong>') a reference number (preceded by a <strong>#</strong>) or phrase, and a closing part (always '<strong>;</strong>'). Here are some examples:</p>
+<div class="table-wrap"><table class="data"><thead><tr><th>symbol</th><th>meaning</th><th>code</th></tr></thead><tbody><tr><td>©</td><td>copyright sign</td><td>&amp;#169;</td></tr><tr><td>←</td><td>leftwards arrow</td><td>&amp;#8592;</td></tr><tr><td>η</td><td>greek small letter eta</td><td>&amp;#951;</td></tr><tr><td>œ</td><td>small oelig</td><td>&amp;#339;</td></tr><tr><td>✓</td><td>check mark</td><td>&amp;#10003;</td></tr><tr><td>⁁</td><td>caret insertion point (addition sign)</td><td>&amp;#8257;</td></tr><tr><td>‸</td><td>caret (smaller addition sign)</td><td>&amp;#8248;</td></tr><tr><td>₰</td><td>deleatur (deletion sign)</td><td>&amp;#8368;</td></tr></tbody></table></div>
+<p>Sometimes you might also need to encode symbols that are normally reserved for the XML encoding itself, such as the ampersand sign (<strong>&amp;</strong>) or angled brackets (<strong>&lt;</strong> or <strong>&gt;</strong>). To make sure the computer does not interpret these symbols incorrectly, you should also transcribe them as entities whenever they occur in the text:</p>
+<div class="table-wrap"><table class="data"><thead><tr><th>symbol</th><th>meaning</th><th>code</th></tr></thead><tbody><tr><td>&amp;</td><td>ampersand</td><td>&amp;amp;</td></tr><tr><td>&lt;</td><td>'lesser than' sign</td><td>&amp;lt;</td></tr><tr><td>&gt;</td><td>'greater than' sign</td><td>&amp;gt;</td></tr></tbody></table></div>
+<p>If you come across other symbols that need to be transcribed, <a href="http://www.w3schools.com/html/html_entities.asp" rel="noopener">you can find the entity codes for most characters here</a>. Or you can go to <a href="http://www.amp-what.com/unicode/search/right%20arrow" rel="noopener">amp-what.com</a> and try to describe the symbol in their search engine.</p>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../assets/search-index.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

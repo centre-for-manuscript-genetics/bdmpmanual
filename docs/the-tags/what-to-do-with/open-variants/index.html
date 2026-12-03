@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Variants · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../../">Home</a><a href="../../../general-remarks/">General Remarks</a><a href="../../" aria-current="true">The Tags</a><a href="../../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../../">The Tags</a></p><ul><li><a href="../../encoding-header/">1. The Header</a><ul><li><a href="../../encoding-header/teiheader/">&lt;teiHeader&gt;</a></li><li><a href="../../encoding-header/filedesc/">&lt;fileDesc&gt;</a></li><li><a href="../../encoding-header/titlestmt/">&lt;titleStmt&gt;</a></li><li><a href="../../encoding-header/publicationstmt/">&lt;publicationStmt&gt;</a></li><li><a href="../../encoding-header/sourcedesc/">&lt;sourceDesc&gt;</a></li><li><a href="../../encoding-header/encodingdesc/">&lt;encodingDesc&gt;</a></li><li><a href="../../encoding-header/profiledesc/">&lt;profileDesc&gt;</a></li></ul></li><li><a href="../../encoding-text/">2. The Text</a><ul><li><a href="../../encoding-text/add/">&lt;add&gt;</a></li><li><a href="../../encoding-text/anchor/">&lt;anchor/&gt;</a></li><li><a href="../../encoding-text/back/">&lt;back&gt;</a></li><li><a href="../../encoding-text/body/">&lt;body&gt;</a></li><li><a href="../../encoding-text/choice/">&lt;choice&gt;</a></li><li><a href="../../encoding-text/corr/">&lt;corr&gt;</a></li><li><a href="../../encoding-text/date/">&lt;date&gt;</a></li><li><a href="../../encoding-text/del/">&lt;del&gt;</a></li><li><a href="../../encoding-text/delspan/">&lt;delSpan/&gt;</a></li><li><a href="../../encoding-text/div/">&lt;div&gt;</a></li><li><a href="../../encoding-text/figure/">&lt;figure&gt;</a></li><li><a href="../../encoding-text/floatingtext/">&lt;floatingText&gt;</a></li><li><a href="../../encoding-text/front/">&lt;front&gt;</a></li><li><a href="../../encoding-text/handshift/">&lt;handShift/&gt;</a></li><li><a href="../../encoding-text/head/">&lt;head&gt;</a></li><li><a href="../../encoding-text/hi/">&lt;hi&gt;</a></li><li><a href="../../encoding-text/l/">&lt;l&gt;</a></li><li><a href="../../encoding-text/lb/">&lt;lb/&gt;</a></li><li><a href="../../encoding-text/lg/">&lt;lg&gt;</a></li><li><a href="../../encoding-text/metamark/">&lt;metamark&gt;</a></li><li><a href="../../encoding-text/note/">&lt;note&gt;</a></li><li><a href="../../encoding-text/num/">&lt;num&gt;</a></li><li><a href="../../encoding-text/p/">&lt;p&gt;</a></li><li><a href="../../encoding-text/pb/">&lt;pb/&gt;</a></li><li><a href="../../encoding-text/restore/">&lt;restore&gt;</a></li><li><a href="../../encoding-text/seg/">&lt;seg&gt;</a></li><li><a href="../../encoding-text/sic/">&lt;sic&gt;</a></li><li><a href="../../encoding-text/sp/">&lt;sp&gt;</a></li><li><a href="../../encoding-text/speaker/">&lt;speaker&gt;</a></li><li><a href="../../encoding-text/stage/">&lt;stage&gt;</a></li><li><a href="../../encoding-text/stamp/">&lt;stamp&gt;</a></li><li><a href="../../encoding-text/text/">&lt;text&gt;</a></li><li><a href="../../encoding-text/unclear/">&lt;unclear&gt;</a></li></ul></li><li><a href="../">3. What to do with…</a><ul><li><a href="../doodles/">Doodles</a></li><li><a href="../diagram/">Diagram</a></li><li class="current"><a href="./" aria-current="page">Open Variants</a></li><li><a href="../transpositions/">Transpositions</a></li></ul></li><li><a href="../../4-validation/">4. Validation</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">The Tags</a> › <a href="../">3. What to do with…</a></nav>
+    <h1>Open Variants</h1>
+    <div class="content">
+<p>In case of an open variant or alternative reading, the inline variant is encoded as a <code>&lt;seg&gt;</code> with a <code>@type</code> attribute <code>"alternative"</code>. The other variant is encoded as an addition with a <code>@type</code> attribute. Both the <code>&lt;seg type="alternative"&gt;</code> and the <code>&lt;add type="alternative"&gt;</code> need an <code>xml:id</code>.</p>
+<div class="panel panel-info">
+<div class="panel-header">
+<p>For example:</p>
+</div>
+<div class="panel-content">
+<p><a href="../../../wp-content/uploads/2014/09/open.png"><img class="aligncenter wp-image-1355 size-full" src="../../../wp-content/uploads/2014/09/open.png" alt="" width="791" height="115" loading="lazy"></a></p>
+<pre class="code"><code>That is <span class="x-t">&lt;seg</span> <span class="x-an">type</span>=<span class="x-av">&quot;alternative&quot;</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;alt1&quot;</span><span class="x-t">&gt;</span>an easy thing to say<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;add</span> <span class="x-an">place</span>=<span class="x-av">&quot;supralinear&quot;</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;alt2&quot;</span> <span class="x-an">type</span>=<span class="x-av">&quot;alternative&quot;</span><span class="x-t">&gt;</span>soon said<span class="x-t">&lt;/add</span><span class="x-t">&gt;</span>.</code></pre>
+</div>
+</div>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../../assets/search-index.js"></script>
+<script src="../../../assets/site.js"></script>
+</body>
+</html>

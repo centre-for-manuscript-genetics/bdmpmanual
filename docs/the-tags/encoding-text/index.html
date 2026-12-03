@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. The Text · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../">Home</a><a href="../../general-remarks/">General Remarks</a><a href="../" aria-current="true">The Tags</a><a href="../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../">The Tags</a></p><ul><li><a href="../encoding-header/">1. The Header</a><ul><li><a href="../encoding-header/teiheader/">&lt;teiHeader&gt;</a></li><li><a href="../encoding-header/filedesc/">&lt;fileDesc&gt;</a></li><li><a href="../encoding-header/titlestmt/">&lt;titleStmt&gt;</a></li><li><a href="../encoding-header/publicationstmt/">&lt;publicationStmt&gt;</a></li><li><a href="../encoding-header/sourcedesc/">&lt;sourceDesc&gt;</a></li><li><a href="../encoding-header/encodingdesc/">&lt;encodingDesc&gt;</a></li><li><a href="../encoding-header/profiledesc/">&lt;profileDesc&gt;</a></li></ul></li><li class="current"><a href="./" aria-current="page">2. The Text</a><ul><li><a href="add/">&lt;add&gt;</a></li><li><a href="anchor/">&lt;anchor/&gt;</a></li><li><a href="back/">&lt;back&gt;</a></li><li><a href="body/">&lt;body&gt;</a></li><li><a href="choice/">&lt;choice&gt;</a></li><li><a href="corr/">&lt;corr&gt;</a></li><li><a href="date/">&lt;date&gt;</a></li><li><a href="del/">&lt;del&gt;</a></li><li><a href="delspan/">&lt;delSpan/&gt;</a></li><li><a href="div/">&lt;div&gt;</a></li><li><a href="figure/">&lt;figure&gt;</a></li><li><a href="floatingtext/">&lt;floatingText&gt;</a></li><li><a href="front/">&lt;front&gt;</a></li><li><a href="handshift/">&lt;handShift/&gt;</a></li><li><a href="head/">&lt;head&gt;</a></li><li><a href="hi/">&lt;hi&gt;</a></li><li><a href="l/">&lt;l&gt;</a></li><li><a href="lb/">&lt;lb/&gt;</a></li><li><a href="lg/">&lt;lg&gt;</a></li><li><a href="metamark/">&lt;metamark&gt;</a></li><li><a href="note/">&lt;note&gt;</a></li><li><a href="num/">&lt;num&gt;</a></li><li><a href="p/">&lt;p&gt;</a></li><li><a href="pb/">&lt;pb/&gt;</a></li><li><a href="restore/">&lt;restore&gt;</a></li><li><a href="seg/">&lt;seg&gt;</a></li><li><a href="sic/">&lt;sic&gt;</a></li><li><a href="sp/">&lt;sp&gt;</a></li><li><a href="speaker/">&lt;speaker&gt;</a></li><li><a href="stage/">&lt;stage&gt;</a></li><li><a href="stamp/">&lt;stamp&gt;</a></li><li><a href="text/">&lt;text&gt;</a></li><li><a href="unclear/">&lt;unclear&gt;</a></li></ul></li><li><a href="../what-to-do-with/">3. What to do with…</a><ul><li><a href="../what-to-do-with/doodles/">Doodles</a></li><li><a href="../what-to-do-with/diagram/">Diagram</a></li><li><a href="../what-to-do-with/open-variants/">Open Variants</a></li><li><a href="../what-to-do-with/transpositions/">Transpositions</a></li></ul></li><li><a href="../4-validation/">4. Validation</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">The Tags</a></nav>
+    <h1>2. The Text</h1>
+    <div class="content">
+<p>As the second child of our project's <code>&lt;TEI&gt;</code> element, the <code>&lt;text&gt;</code> element contains the encoded transcription of all of the text on the documents. At the <a href="http://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, we work with three different types of text: prose, poetry, and drama. You can find a minimally encoded example of each of these types of text below, and more information on all of the tags we use in the <code>&lt;text&gt;</code> element in the tree-like tag structure in the sidebar.</p>
+<div class="tabs">
+<div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" aria-controls="pane-0-0" id="pane-0-0-tab">Prose</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-1" id="pane-0-1-tab">Poetry</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-2" id="pane-0-2-tab">Drama</button></div>
+<div class="tab-pane" role="tabpanel" id="pane-0-0" aria-labelledby="pane-0-0-tab" data-title="Prose">
+
+<div class="panel panel-info">
+<div class="panel-header">
+<p>Prose Example</p>
+</div>
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;text</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;MS-UoR-2934&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;body</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;div</span> <span class="x-an">type</span>=<span class="x-av">&quot;page&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;01r&quot;</span> <span class="x-an">rend</span>=<span class="x-av">&quot;recto&quot;</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;pb</span> <span class="x-an">n</span>=<span class="x-av">&quot;01r&quot;</span><span class="x-t">/&gt;</span>
+        <span class="x-t">&lt;head</span><span class="x-t">&gt;</span>TITLE<span class="x-t">&lt;/head</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0127]&quot;</span><span class="x-t">&gt;</span>xxx.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0127|001]&quot;</span> <span class="x-an">rend</span>=<span class="x-av">&quot;part1&quot;</span><span class="x-t">&gt;</span>xxxxx xxx xxx xxxxxxxxxxxxxxxxx <span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+
+<span class="x-t">&lt;/div</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;div</span> <span class="x-an">type</span>=<span class="x-av">&quot;page&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;02r&quot;</span> <span class="x-an">rend</span>=<span class="x-av">&quot;recto&quot;</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;pb</span> <span class="x-an">n</span>=<span class="x-av">&quot;02r&quot;</span><span class="x-t">/&gt;</span>
+            <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0127|001]&quot;</span> <span class="x-an">rend</span>=<span class="x-av">&quot;part2&quot;</span><span class="x-t">&gt;</span>xxxxxxxxx.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0128]&quot;</span><span class="x-t">&gt;</span>xxxxxxxxxx.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+
+<span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0129]&quot;</span><span class="x-t">&gt;</span>xxxx.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;seg</span> <span class="x-an">type</span>=<span class="x-av">&quot;paralipomena&quot;</span><span class="x-t">&gt;</span>xxx.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0130]&quot;</span><span class="x-t">&gt;</span>xxxxxx.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0130]&quot;</span><span class="x-t">&gt;</span>xxxxxxxxxxxxxx xxxxxxxx.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span><span class="x-t">&lt;/div</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/body</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/text</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-1" aria-labelledby="pane-0-1-tab" data-title="Poetry" hidden>
+
+<div class="panel panel-info">
+<div class="panel-header">
+<p>Prose Example</p>
+</div>
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;text</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;MS-UoR-3316&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;body</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;div</span> <span class="x-an">type</span>=<span class="x-av">&quot;poem&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;01&quot;</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;head</span><span class="x-t">&gt;</span>Comment dire<span class="x-t">&lt;/head</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;lg</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;l</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-3316,[0001]&quot;</span><span class="x-t">&gt;</span>xxx<span class="x-t">&lt;/l</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;l</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-3316,[0002]&quot;</span><span class="x-t">&gt;</span>xxx<span class="x-t">&lt;/l</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;l</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-3316,[0003]&quot;</span><span class="x-t">&gt;</span>xxx<span class="x-t">&lt;/l</span><span class="x-t">&gt;</span>
+            <span class="x-t">&lt;/lg</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;/div</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;/body</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/text</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-2" aria-labelledby="pane-0-2-tab" data-title="Drama" hidden>
+
+<div class="panel panel-info">
+<div class="panel-header">
+<p>Drama Example</p>
+</div>
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;text</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;MS-HRC-2352&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;body</span><span class="x-t">&gt;</span>
+      <span class="x-t">&lt;div</span> <span class="x-an">type</span>=<span class="x-av">&quot;act&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;01&quot;</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;head</span><span class="x-t">&gt;</span>Act I<span class="x-t">&lt;head</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-HRC-2352,[0001]&quot;</span><span class="x-t">&gt;</span><span class="x-t">&lt;stage</span><span class="x-t">&gt;</span>Enter Clov.<span class="x-t">&lt;/stage</span><span class="x-t">&gt;</span><span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;sp</span> <span class="x-an">who</span>=<span class="x-av">&quot;c&quot;</span><span class="x-t">&gt;</span><span class="x-t">&lt;speaker</span><span class="x-t">&gt;</span>Clov<span class="x-t">&lt;/speaker</span><span class="x-t">&gt;</span>
+                <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-HRC-2352,[0002]&quot;</span><span class="x-t">&gt;</span>xxx<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+                <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-HRC-2352,[0003]&quot;</span><span class="x-t">&gt;</span>xxx<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+
+        <span class="x-t">&lt;/sp</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;sp</span> <span class="x-an">who</span>=<span class="x-av">&quot;h&quot;</span><span class="x-t">&gt;</span><span class="x-t">&lt;speaker</span><span class="x-t">&gt;</span>Hamm<span class="x-t">&lt;/speaker</span><span class="x-t">&gt;</span>
+                <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-HRC-2352,[0004]&quot;</span><span class="x-t">&gt;</span>xxx<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+
+        <span class="x-t">&lt;/sp</span><span class="x-t">&gt;</span>
+      <span class="x-t">&lt;/div</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;/body</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/text</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+
+</div>
+</div>
+<ul class="child-list"><li><a href="add/">&lt;add&gt;</a></li><li><a href="anchor/">&lt;anchor/&gt;</a></li><li><a href="back/">&lt;back&gt;</a></li><li><a href="body/">&lt;body&gt;</a></li><li><a href="choice/">&lt;choice&gt;</a></li><li><a href="corr/">&lt;corr&gt;</a></li><li><a href="date/">&lt;date&gt;</a></li><li><a href="del/">&lt;del&gt;</a></li><li><a href="delspan/">&lt;delSpan/&gt;</a></li><li><a href="div/">&lt;div&gt;</a></li><li><a href="figure/">&lt;figure&gt;</a></li><li><a href="floatingtext/">&lt;floatingText&gt;</a></li><li><a href="front/">&lt;front&gt;</a></li><li><a href="handshift/">&lt;handShift/&gt;</a></li><li><a href="head/">&lt;head&gt;</a></li><li><a href="hi/">&lt;hi&gt;</a></li><li><a href="l/">&lt;l&gt;</a></li><li><a href="lb/">&lt;lb/&gt;</a></li><li><a href="lg/">&lt;lg&gt;</a></li><li><a href="metamark/">&lt;metamark&gt;</a></li><li><a href="note/">&lt;note&gt;</a></li><li><a href="num/">&lt;num&gt;</a></li><li><a href="p/">&lt;p&gt;</a></li><li><a href="pb/">&lt;pb/&gt;</a></li><li><a href="restore/">&lt;restore&gt;</a></li><li><a href="seg/">&lt;seg&gt;</a></li><li><a href="sic/">&lt;sic&gt;</a></li><li><a href="sp/">&lt;sp&gt;</a></li><li><a href="speaker/">&lt;speaker&gt;</a></li><li><a href="stage/">&lt;stage&gt;</a></li><li><a href="stamp/">&lt;stamp&gt;</a></li><li><a href="text/">&lt;text&gt;</a></li><li><a href="unclear/">&lt;unclear&gt;</a></li></ul>
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../assets/search-index.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

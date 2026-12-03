@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elements and Tags · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../">Home</a><a href="../" aria-current="true">General Remarks</a><a href="../../the-tags/">The Tags</a><a href="../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../">General Remarks</a></p><ul><li><a href="../markup/">First Things First: Markup</a></li><li class="current"><a href="./" aria-current="page">Elements and Tags</a></li><li><a href="../attributes-and-their-values/">Attributes and Their Values</a></li><li><a href="../special-case-xmlid/">Special Case: @xml:id</a></li><li><a href="../entities/">Entities</a></li><li><a href="../spacing/">Spacing</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">General Remarks</a></nav>
+    <h1>Elements and Tags</h1>
+    <div class="content">
+<h3>Elements</h3>
+<p>Elements are the building blocks of markup languages such as XML. This is an example of a text element:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;text</span><span class="x-t">&gt;</span>This is the text<span class="x-t">&lt;/text</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p>An element starts with an opening tag (here: <a href="../../the-tags/encoding-text/text/"><code>&lt;text&gt;</code></a>), followed by its content (here: <strong>This is the text</strong>), and ends with a closing tag (here: <a href="../../the-tags/encoding-text/text/"><code>&lt;/text&gt;</code></a>).</p>
+<hr />
+<h3>Tags</h3>
+<p>Tags mark the start and the beginning of an element. There are three types of tags: opening tags, closing tags, and milestone tags:</p>
+<ol style="padding-left: 30px; text-align: justify;">
+<li>An <strong>opening tag</strong> starts with an opening angled bracket (<strong>&lt;</strong>), followed by the element's name (here: <strong>text</strong>), and ends with a closing angled bracket (<strong>&gt;</strong>).</li>
+<li>A <strong>closing tag</strong> starts with an opening angled bracket and a backslash (<b>&lt;/</b>), followed by the element's name (here: <strong>text</strong>), and ends with a closing angled bracket (<strong>&gt;</strong>).</li>
+<li>A <strong>milestone tag</strong> represents what is called an <strong>empty element</strong>: an element that does not have any content. These empty elements can be used to point to a specific point in the text, rather than to a selection of text. A good example of an empty element is the one that represents a pagebreak: <a href="../../the-tags/encoding-text/pb/"><code>&lt;pb/&gt;</code></a>. A milestone tag starts with an opening angled bracket (<strong>&lt;</strong>), followed by the element's name (here: <strong>pb</strong>), and ends with a backslash and a closing angled bracket (<strong>/&gt;</strong>).</li>
+</ol>
+<div class="table-wrap"><table class="data"><thead><tr><th>No.</th><th>type</th><th>description</th><th>example</th></tr></thead><tbody><tr><td>1</td><td>opening tag</td><td>opens an element</td><td>&lt;text&gt;</td></tr><tr><td>2</td><td>closing tag</td><td>closes an element</td><td>&lt;/text&gt;</td></tr><tr><td>3</td><td>milestone tag</td><td>represents an empty element</td><td>&lt;pb/&gt;</td></tr></tbody></table></div>
+<hr />
+<h3>Nesting</h3>
+<p>Tags beget tags. In the following example, <a href="../../the-tags/encoding-text/text/"><code>&lt;text&gt;</code></a> is what we call the <strong>parent tag</strong> of <a href="../../the-tags/encoding-text/body/"><code>&lt;body&gt;</code></a> and <a href="../../the-tags/encoding-text/body/"><code>&lt;body&gt;</code></a> is the <strong>child tag</strong> of <a href="../../the-tags/encoding-text/text/"><code>&lt;text&gt;</code></a>.</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;text</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;body</span><span class="x-t">&gt;</span>The body of the text<span class="x-t">&lt;/body</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/text</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<div class="panel panel-danger">
+<div class="panel-header">
+<p>Important!</p>
+</div>
+<div class="panel-content">
+<p>For an XML document to work, it needs to be well-formed. That means that all <strong>child tags</strong> have to be properly nested inside their <strong>parent tags</strong> like <a href="http://en.wikipedia.org/wiki/Matryoshka_doll" rel="noopener">Russian Matryoshka dolls</a>.</p>
+</div>
+</div>
+<div class="panel panel-info">
+<div class="panel-header">
+<p>For example:</p>
+</div>
+<div class="panel-content">
+<pre class="code"><code><span><span class="x-t">&lt;text</span><span class="x-t">&gt;</span> <span class="x-t">&lt;body</span><span class="x-t">&gt;</span><span class="x-t">&lt;/body</span><span class="x-t">&gt;</span> <span class="x-t">&lt;/text</span><span class="x-t">&gt;</span></span>
+<span></span>
+<span class="hl">is CORRECT</span></code></pre>
+<p><em>while:</em></p>
+<pre class="code"><code><span><span class="x-t">&lt;text</span><span class="x-t">&gt;</span> <span class="x-t">&lt;body</span><span class="x-t">&gt;</span><span class="x-t">&lt;/text</span><span class="x-t">&gt;</span> <span class="x-t">&lt;/body</span><span class="x-t">&gt;</span> </span>
+<span></span>
+<span class="hl">is INCORRECT</span></code></pre>
+</div>
+<div class="panel-footer">
+<p>NB: If you nest your tags incorrectly, your XML-document will produce an error when you try to visualize it in a browser.</p>
+</div>
+</div>
+<hr />
+<a id="Validation" class="anchor"></a>
+<h3>Validation</h3>
+<p>While your XML will <strong>work</strong> (i.e.: be able to be displayed in a browser without producing any errors) as long as it is <strong>well-formed</strong>, it also needs to be <b>valid </b>if you want other people to be able to use and process it. In our case, because we work with <a href="http://www.tei-c.org" rel="noopener">TEI</a>-compliant XML, this means that our code will need to comply to the <a href="http://www.tei-c.org/Vault/P5/2.3.0/doc/tei-p5-doc/en/html/" rel="noopener">TEI Guidelines</a>.</p>
+<p>These guidelines do not only specify <strong>which</strong> tags we can use (e.g.: that <a href="../../the-tags/encoding-text/p/"><code>&lt;p&gt;</code></a> describes a paragraph, or that <a href="../../the-tags/encoding-text/del/"><code>&lt;del&gt;</code></a> describes a deletion); they also contain a strict set of rules to specify exactly <strong>how</strong> we can use those tags. For example, they specify that the <a href="../../the-tags/encoding-text/body/"><code>&lt;body&gt;</code></a> tag (which represents a body of text) must always be the direct child of a <a href="../../the-tags/encoding-text/text/"><code>&lt;text&gt;</code></a> tag. This means that</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span><span class="x-t">&lt;TEI</span><span class="x-t">&gt;</span></span>
+<span>    <span class="x-t">&lt;text</span><span class="x-t">&gt;</span></span>
+<span>        <span class="x-t">&lt;body</span><span class="x-t">&gt;</span></span>
+<span>        <span class="x-t">&lt;/body</span><span class="x-t">&gt;</span></span>
+<span>    <span class="x-t">&lt;/text</span><span class="x-t">&gt;</span></span>
+<span><span class="x-t">&lt;/TEI</span><span class="x-t">&gt;</span></span>
+<span></span>
+<span class="hl">is CORRECT</span></code></pre>
+</div>
+</div>
+<p>while:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span><span class="x-t">&lt;TEI</span><span class="x-t">&gt;</span></span>
+<span>    <span class="x-t">&lt;body</span><span class="x-t">&gt;</span></span>
+<span>    <span class="x-t">&lt;/body</span><span class="x-t">&gt;</span></span>
+<span><span class="x-t">&lt;/TEI</span><span class="x-t">&gt;</span></span>
+<span></span>
+<span class="hl">is INCORRECT</span></code></pre>
+</div>
+</div>
+<p>To help you to follow these rules without having to look them up in the TEI Guidelines for every tag, we have decided to start de description of every tag with a table that contains that tag's <b>validation information</b>. Those tables should speak for themselves: every tag <strong>must be</strong> the direct child of one of the tags in its <strong>Contained by</strong> section, and every tag <strong>can only be</strong> the parent tag of those tags specified in its <strong>May Contain</strong> section. (The table also contains a list of the attributes that tag can contain, but we'll get to that in the next section when we're discussing <a href="../attributes-and-their-values/">Attributes and their Values</a>.)</p>
+<p>The BDMP's full validation schema can also be downloaded from our <a href="../../the-tags/4-validation/">Validation</a> page.</p>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../assets/search-index.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

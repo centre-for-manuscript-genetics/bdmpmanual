@@ -1,0 +1,28 @@
+# macOS / local tooling
+.DS_Store
+.claude/
+
+# WordPress leftovers: database backups and unused uploads must NOT be published.
+# Only the files the pages use are kept (build.py copies them into docs/).
+/wp-content/**
+!/wp-content/**/
+!/wp-content/uploads/2014/05/loose.png
+!/wp-content/uploads/2014/08/boxed.png
+!/wp-content/uploads/2014/08/choice.png
+!/wp-content/uploads/2014/08/circled.png
+!/wp-content/uploads/2014/08/connect.png
+!/wp-content/uploads/2014/08/deleatur.png
+!/wp-content/uploads/2014/08/handshift.png
+!/wp-content/uploads/2014/08/indented.png
+!/wp-content/uploads/2014/08/metamark3.png
+!/wp-content/uploads/2014/08/metamark4.png
+!/wp-content/uploads/2014/08/metamark6.png
+!/wp-content/uploads/2014/08/restore.png
+!/wp-content/uploads/2014/08/updownconnect.png
+!/wp-content/uploads/2014/09/choice.png
+!/wp-content/uploads/2014/09/diagram.png
+!/wp-content/uploads/2014/09/doodle1-150x150.png
+!/wp-content/uploads/2014/09/doodle1.png
+!/wp-content/uploads/2014/09/open.png
+!/wp-content/uploads/2014/09/transp.png
+!/wp-content/uploads/2016/11/BDMP-Schema-v9.zip

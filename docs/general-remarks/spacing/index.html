@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spacing · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../">Home</a><a href="../" aria-current="true">General Remarks</a><a href="../../the-tags/">The Tags</a><a href="../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../">General Remarks</a></p><ul><li><a href="../markup/">First Things First: Markup</a></li><li><a href="../elements-and-tags/">Elements and Tags</a></li><li><a href="../attributes-and-their-values/">Attributes and Their Values</a></li><li><a href="../special-case-xmlid/">Special Case: @xml:id</a></li><li><a href="../entities/">Entities</a></li><li class="current"><a href="./" aria-current="page">Spacing</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">General Remarks</a></nav>
+    <h1>Spacing</h1>
+    <div class="content">
+<h3>Mind the Gap!</h3>
+<p>Please use tags and spaces in such a way that, if you take out all the tags, you end up with a normally spaced text. Please do not put a space between the opening element of a tag and the first word within that tag, and also please do not put a space between the last word within a tag and the closing element. For example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code>A <span class="x-t">&lt;del</span><span class="x-t">&gt;</span>deleted<span class="x-t">&lt;del</span><span class="x-t">&gt;</span> word = CORRECT
+A <span class="x-t">&lt;del</span><span class="x-t">&gt;</span> deleted <span class="x-t">&lt;del</span><span class="x-t">&gt;</span> word = INCORRECT
+A<span class="x-t">&lt;del</span><span class="x-t">&gt;</span> deleted <span class="x-t">&lt;del</span><span class="x-t">&gt;</span>word = INCORRECT</code></pre>
+</div>
+</div>
+<hr />
+<div class="panel panel-danger">
+<div class="panel-header">
+<p>Important!</p>
+</div>
+<div class="panel-content">
+<p>For everything to work correctly, the <a href="../../the-tags/encoding-text/seg/"><code>&lt;seg&gt;</code></a> and <a href="../../the-tags/encoding-text/lb/"><code>&lt;lb/&gt;</code></a> tags each have to meet some very specific spacing requirements. For more information, please refer to their more detailed individual descriptions.</p>
+</div>
+</div>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../assets/search-index.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

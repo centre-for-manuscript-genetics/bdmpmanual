@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Read the Manual · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../">Home</a><a href="../../general-remarks/">General Remarks</a><a href="../../the-tags/">The Tags</a><a href="../" aria-current="true">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../">More Info</a></p><ul><li><a href="../about-the-manual/">About the Manual</a></li><li class="current"><a href="./" aria-current="page">How to Read the Manual</a></li><li><a href="../useful-links/">Useful Links</a></li><li><a href="../news-and-updates/">News and Updates</a></li><li><a href="../contact/">Contact</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">More Info</a></nav>
+    <h1>How to Read the Manual</h1>
+    <div class="content">
+<h3>General Remarks</h3>
+<p>If this is the first time you are visiting this website (or even reading our Encoding Manual in general), it might be a good idea to start off by reading our <a href="../../general-remarks/">General Remarks</a> pages. The first three of those (<a style="color: #da4453;" href="../../general-remarks/markup/">First Things First: Markup</a>, <a style="color: #da4453;" href="../../general-remarks/elements-and-tags/">Elements and Tags</a>, and<span style="color: #000000;"> </span><a style="color: #da4453;" href="../../general-remarks/attributes-and-their-values/">Attributes and Their Values</a>) offer some very basic information on (TEI-)XML in general, while the last three (<a style="color: #da4453;" href="../../general-remarks/special-case-xmlid/">Special Case: @xml:id</a>, <a style="color: #da4453;" href="../../general-remarks/entities/">Entities</a>, and <a style="color: #da4453;" href="../../general-remarks/spacing/">Spacing</a>) each discuss a specific feature of (our) encoding in more detail.</p>
+<h3>Specific Tags</h3>
+<p>If you are interested in a specific element, you can try navigating your way to its description by entering its name in the search bar (at the top of each page). Or, if you know whether it's an element that either belongs in <a href="../../the-tags/encoding-header/">The Header</a> or in <a href="../../the-tags/encoding-text/">The Text</a>, you can navigate your way to either one of those pages, and find their respective elements presented in a tree-like structure in the sidebar, that tells you on which level you would be most likely to find that element. In <a href="../../the-tags/encoding-text/">The Text</a> section, this tree-like structure displays all of the tags we use in the <code>&lt;text&gt;</code> element. <a href="../../the-tags/encoding-header/">The Header</a> section works a little differently, as it is subdivided into the <code>&lt;teiHeader&gt;</code>'s three major modules (one of which is subdivided into three submodules). Each of these (sub)modules contains more detailed information on all of the tags that can be used within those modules.</p>
+<h3>Code</h3>
+<p>As you may already have noticed in the above, when elements, attributes, entities, small snippets of code etc. are mentioned in the text, they are rendered in red with a grey background like this: <code>&lt;element&gt;</code> <code>@attribute</code> <code>#&amp;entity;</code>. We are currently in the process of linking the elements that are mentioned in the text to their individual tag descriptions, so you can click on them for an even faster navigation experience. When this process is finished, we will let you know through the <a href="../news-and-updates/">News and Updates</a> page.</p>
+<p>Larger strings of code are separated from the text itself (like you would a <code>&lt;blockquote&gt;</code>), put inside a blue panel, and rendered with syntax highlights. Although we try to make these strings of code as readable as possible by using hard returns and spacing to indicate element nesting, they may not fit inside the panel, depending on your screen size. In that case, you can always scroll the panel horizontally to read the rest of the code, as in the following example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code>This is an example of a very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very very long string of code.
+
+Scroll this panel horizontally to read all of the code.</code></pre>
+</div>
+</div>
+<h3>Validation information</h3>
+<p>Each tag description starts with a table that contains the element's validation information. This table should speak for itself: in the XML transcription of the text, the element <strong>has to be a direct child</strong> of one of the tags in the <strong>Contained by</strong> row, and <strong>can only have </strong>those<strong> </strong>elements<b> </b>in the <strong>May Contain</strong> row <strong>as its direct children</strong>. To find out why this is the case (and what are child or parent tags in the first place), please read the <a href="../../general-remarks/elements-and-tags/#Validation">Validation</a> section of the <a href="../../general-remarks/elements-and-tags/">Elements and Tags</a> page. The last row of the table contains the attributes the element may have, with obligatory attributes r<span style="color: #000000;">endered in </span><span style="color: #2ea2cc;"><span style="font-weight: bold;">blue</span></span><span style="color: #000000;">, and optional attributes rendered in </span><span style="font-weight: bold; color: #000000;">black</span><span style="color: #000000;">.</span></p>
+<h3>Other information</h3>
+<p>The rest of the tag description gives you more information about the element itself. The first part, titled '<strong>What is it?</strong>' will give you a short description of what the element stands for, and how we use it. If the element in question has any attributes, they will be listed under the next heading, titled '<strong>Attributes</strong>'. This section is subdivided into different 'tabs',  each of which explains the use of one of the element's attributes, like this:</p>
+<div class="tabs">
+<div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" aria-controls="pane-0-0" id="pane-0-0-tab">@attribute 1</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-1" id="pane-0-1-tab">@attribute 2</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-2" id="pane-0-2-tab">@attribute 3</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-3" id="pane-0-3-tab">@attribute 4</button></div>
+<div class="tab-pane" role="tabpanel" id="pane-0-0" aria-labelledby="pane-0-0-tab" data-title="@attribute 1">
+
+<p><em>A description of the element's first attribute. Click tabs above to navigate.</em></p>
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-1" aria-labelledby="pane-0-1-tab" data-title="@attribute 2" hidden>
+
+<p><em>A description of the element's second attribute. <em>Click tabs above to navigate.</em></em></p>
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-2" aria-labelledby="pane-0-2-tab" data-title="@attribute 3" hidden>
+
+<p><em>A description of the element's third attribute. <em>Click tabs above to navigate.</em></em></p>
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-3" aria-labelledby="pane-0-3-tab" data-title="@attribute 4" hidden>
+
+<p><em>A description of the element's fourth attribute. <em>Click tabs above to navigate.</em></em></p>
+
+</div>
+</div>
+<p>You can read the description of each of these attributes by clicking on the relevant tab. If there is anything else you need to know about the element you're researching, you will find it listed below the attribute description.</p>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../assets/search-index.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

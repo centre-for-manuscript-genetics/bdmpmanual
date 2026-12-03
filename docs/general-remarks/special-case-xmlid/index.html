@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Special Case: @xml:id · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../">Home</a><a href="../" aria-current="true">General Remarks</a><a href="../../the-tags/">The Tags</a><a href="../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../">General Remarks</a></p><ul><li><a href="../markup/">First Things First: Markup</a></li><li><a href="../elements-and-tags/">Elements and Tags</a></li><li><a href="../attributes-and-their-values/">Attributes and Their Values</a></li><li class="current"><a href="./" aria-current="page">Special Case: @xml:id</a></li><li><a href="../entities/">Entities</a></li><li><a href="../spacing/">Spacing</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">General Remarks</a></nav>
+    <h1>Special Case: @xml:id</h1>
+    <div class="content">
+<p><span>Some tags will use an </span><code>@xml:id</code><span> to refer to a single, specific element. For example, if we 'declare' in the </span><a href="../../the-tags/encoding-header/teiheader/"><code>&lt;teiHeader&gt;</code></a><span> that Samuel Beckett is the author of the transcribed work by typing:</span></p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;author</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;SB&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;name</span><span class="x-t">&gt;</span>Samuel Beckett<span class="x-t">&lt;/name</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/author</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p><span>the computer will know that every time we mention the initials "<strong>SB</strong>" as an attribute's value</span><span>, we are referring to Samuel Beckett. To connect these initials back to the <code>@xml:id</code>, they have to be preceded by a hashtag (<strong>#</strong>). For example:</span></p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;del</span> <span class="x-an">hand</span>=<span class="x-av">&quot;#SB&quot;</span><span class="x-t">&gt;</span> = CORRECT
+<span class="x-t">&lt;del</span> <span class="x-an">hand</span>=<span class="x-av">&quot;SB&quot;</span><span class="x-t">&gt;</span> = INCORRECT</code></pre>
+</div>
+</div>
+<hr />
+<h3>Formal requirements:</h3>
+<p><span>For this system to work, every </span><code>@xml:id</code><span> has to be </span><strong>unique</strong><span> (no two occurrences in the same XML-document), and has to start with a </span><strong>letter</strong>. For example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;seg</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;qdfjkls&quot;</span><span class="x-t">&gt;</span> = CORRECT
+<span class="x-t">&lt;seg</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;1qfqdfjk&quot;</span><span class="x-t">&gt;</span> = INCORRECT</code></pre>
+</div>
+</div>
+<p><span>The length of the </span><code>@xml:id</code><span> may vary. Also, please do not use any spaces, and only use standard (</span><strong>ASCII</strong><span>) letters (</span><strong>a-z</strong><span>; </span><strong>A-Z</strong><span>), numbers (</span><strong>0-9</strong><span>), underscores (</span><strong>_</strong><span>) or dashes (</span><strong>-</strong><span>). </span></p>
+<div class="panel panel-danger">
+<div class="panel-header">
+<p>Important!</p>
+</div>
+<div class="panel-content">
+<p>While XML syntax demands <code>@xml:id</code>s to be unique in the document, the BDMP's cross-document functionalities require <code>@xml:id</code>s to be <strong>unique across the entire module</strong>. A good way to achieve this is to start each value with a short code for the current document, such as 'ts1', 'ms1', 'ts2', and so on, followed by a random string of characters.</p>
+</div>
+</div>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../assets/search-index.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

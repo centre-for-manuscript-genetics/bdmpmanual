@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&lt;seg&gt; · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../../">Home</a><a href="../../../general-remarks/">General Remarks</a><a href="../../" aria-current="true">The Tags</a><a href="../../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../../">The Tags</a></p><ul><li><a href="../../encoding-header/">1. The Header</a><ul><li><a href="../../encoding-header/teiheader/">&lt;teiHeader&gt;</a></li><li><a href="../../encoding-header/filedesc/">&lt;fileDesc&gt;</a></li><li><a href="../../encoding-header/titlestmt/">&lt;titleStmt&gt;</a></li><li><a href="../../encoding-header/publicationstmt/">&lt;publicationStmt&gt;</a></li><li><a href="../../encoding-header/sourcedesc/">&lt;sourceDesc&gt;</a></li><li><a href="../../encoding-header/encodingdesc/">&lt;encodingDesc&gt;</a></li><li><a href="../../encoding-header/profiledesc/">&lt;profileDesc&gt;</a></li></ul></li><li><a href="../">2. The Text</a><ul><li><a href="../add/">&lt;add&gt;</a></li><li><a href="../anchor/">&lt;anchor/&gt;</a></li><li><a href="../back/">&lt;back&gt;</a></li><li><a href="../body/">&lt;body&gt;</a></li><li><a href="../choice/">&lt;choice&gt;</a></li><li><a href="../corr/">&lt;corr&gt;</a></li><li><a href="../date/">&lt;date&gt;</a></li><li><a href="../del/">&lt;del&gt;</a></li><li><a href="../delspan/">&lt;delSpan/&gt;</a></li><li><a href="../div/">&lt;div&gt;</a></li><li><a href="../figure/">&lt;figure&gt;</a></li><li><a href="../floatingtext/">&lt;floatingText&gt;</a></li><li><a href="../front/">&lt;front&gt;</a></li><li><a href="../handshift/">&lt;handShift/&gt;</a></li><li><a href="../head/">&lt;head&gt;</a></li><li><a href="../hi/">&lt;hi&gt;</a></li><li><a href="../l/">&lt;l&gt;</a></li><li><a href="../lb/">&lt;lb/&gt;</a></li><li><a href="../lg/">&lt;lg&gt;</a></li><li><a href="../metamark/">&lt;metamark&gt;</a></li><li><a href="../note/">&lt;note&gt;</a></li><li><a href="../num/">&lt;num&gt;</a></li><li><a href="../p/">&lt;p&gt;</a></li><li><a href="../pb/">&lt;pb/&gt;</a></li><li><a href="../restore/">&lt;restore&gt;</a></li><li class="current"><a href="./" aria-current="page">&lt;seg&gt;</a></li><li><a href="../sic/">&lt;sic&gt;</a></li><li><a href="../sp/">&lt;sp&gt;</a></li><li><a href="../speaker/">&lt;speaker&gt;</a></li><li><a href="../stage/">&lt;stage&gt;</a></li><li><a href="../stamp/">&lt;stamp&gt;</a></li><li><a href="../text/">&lt;text&gt;</a></li><li><a href="../unclear/">&lt;unclear&gt;</a></li></ul></li><li><a href="../../what-to-do-with/">3. What to do with…</a><ul><li><a href="../../what-to-do-with/doodles/">Doodles</a></li><li><a href="../../what-to-do-with/diagram/">Diagram</a></li><li><a href="../../what-to-do-with/open-variants/">Open Variants</a></li><li><a href="../../what-to-do-with/transpositions/">Transpositions</a></li></ul></li><li><a href="../../4-validation/">4. Validation</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">The Tags</a> › <a href="../">2. The Text</a></nav>
+    <h1>&lt;seg&gt;</h1>
+    <div class="content">
+<h3>Validation Information:</h3>
+<div class="table-wrap"><table class="validation"><thead><tr><th>Rules</th><th>Values</th></tr></thead><tbody><tr><th scope="row">Contained by:</th><td><span class="taglist"><span>&lt;<a href="../add/">add</a>&gt;</span><span>&lt;<a href="../choice/">choice</a>&gt;</span><span>&lt;<a href="../date/">date</a>&gt;</span><span>&lt;<a href="../del/">del</a>&gt;</span><span>&lt;<a href="../head/">head</a>&gt;</span><span>&lt;<a href="../metamark/">metamark</a>&gt;</span><span>&lt;<a href="../note/">note</a>&gt;</span><span>&lt;<a href="../num/">num</a>&gt;</span><span>&lt;<a href="../p/">p</a>&gt;</span><span>&lt;<a href="../restore/">restore</a>&gt;</span><span>&lt;<a href="./">seg</a>&gt;</span><span>&lt;<a href="../sic/">sic</a>&gt;</span><span>&lt;<a href="../stamp/">stamp</a>&gt;</span><span>&lt;<a href="../unclear/">unclear</a>&gt;</span></span></td></tr><tr><th scope="row">May contain:</th><td><span class="taglist"><span>&lt;<a href="../add/">add</a>&gt;</span><span>&lt;<a href="../anchor/">anchor</a>/&gt;</span><span>&lt;<a href="../choice/">choice</a>&gt;</span><span>&lt;<a href="../date/">date</a>&gt;</span><span>&lt;<a href="../del/">del</a>&gt;</span><span>&lt;<a href="../delspan/">delSpan</a>/&gt;</span><span>&lt;<a href="../floatingtext/">floatingText</a>&gt;</span><span>&lt;<a href="../lb/">lb</a>/&gt;</span><span>&lt;<a href="../lg/">lg</a>&gt;</span><span>&lt;<a href="../metamark/">metamark</a>&gt;</span><span>&lt;<a href="../note/">note</a>&gt;</span><span>&lt;<a href="../num/">num</a>&gt;</span><span>&lt;<a href="../pb/">pb</a>/&gt;</span><span>&lt;<a href="../restore/">restore</a>&gt;</span><span>&lt;<a href="./">seg</a>&gt;</span><span>&lt;<a href="../stamp/">stamp</a>&gt;</span><span>&lt;<a href="../unclear/">unclear</a>&gt;</span></span></td></tr><tr><th scope="row">Attributes:</th><td><span class="taglist"><span>@<strong>n</strong></span><span>@<strong>rend</strong></span><span>@<strong>type</strong></span><span>@<strong>version</strong></span></span></td></tr></tbody></table></div>
+<hr />
+<h3>What is it?</h3>
+<p>The <code>&lt;seg&gt;</code> tag contains a sentence in the manuscript. To make the edition's collation and Synoptic Sentence View tools work, we give each sentence a sentence number. These numbers are derived from the module's 'base text' - usually its first edition.</p>
+<hr />
+<h3>Attributes</h3>
+<div class="tabs">
+<div class="tab-list" role="tablist"><button type="button" role="tab" aria-selected="true" aria-controls="pane-0-0" id="pane-0-0-tab">@n</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-1" id="pane-0-1-tab">@rend</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-2" id="pane-0-2-tab">@type</button><button type="button" role="tab" aria-selected="false" aria-controls="pane-0-3" id="pane-0-3-tab">@version</button></div>
+<div class="tab-pane" role="tabpanel" id="pane-0-0" aria-labelledby="pane-0-0-tab" data-title="@n">
+
+<p>The value of the <code>@n</code> attribute starts with the manuscript's catalogue number, followed by a comma, and ends with the sentence number itself in between square brackets. For example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0127]&quot;</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p>In the case of a sentence that eventually did not make it into the base text, take the number of the preceding sentence that did make it into the base text, add a vertical bar (<strong>|</strong>) and continue numbering:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0127|001]&quot;</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p>The first number should always consist of 4 digits: (<strong>0001</strong> and so on), the second number (after the vertical bar) should always consist of 3 digits: (<strong>001</strong> and so on).</p>
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-1" aria-labelledby="pane-0-1-tab" data-title="@rend" hidden>
+
+<p>In manuscripts (not typescripts!), because we follow a more document-oriented hierarchy, we have to close all <code>&lt;seg&gt;</code> tags before moving on to the next facsimile. Whenever a sentence continues on another facsimile (e.g. from <code>"01r"</code> to <code>"02r"</code>), we link these two parts of the sentence together by using the <code>@rend</code> attribute, adding the values <code>"part1"</code> and <code>"part2"</code> (and, in the case of extremely long sentences, <code>"part3"</code>, <code>"part4"</code>, etc.). For example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;div</span> <span class="x-an">type</span>=<span class="x-av">&quot;page&quot;</span> <span class="x-an">rend</span>=<span class="x-av">&quot;recto&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;01r&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;pb</span> <span class="x-an">n</span>=<span class="x-av">&quot;01r&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;p</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;seg</span><span class="x-t">&gt;</span>…<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;seg</span> <span class="x-an">rend</span>=<span class="x-av">&quot;part1&quot;</span><span class="x-t">&gt;</span>…<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;/p</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/div</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;div</span> <span class="x-an">type</span>=<span class="x-av">&quot;page&quot;</span> <span class="x-an">rend</span>=<span class="x-av">&quot;verso&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;01v&quot;</span><span class="x-t">&gt;</span><span class="x-t">&lt;/div</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;div</span> <span class="x-an">type</span>=<span class="x-av">&quot;page&quot;</span> <span class="x-an">rend</span>=<span class="x-av">&quot;recto&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;02r&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;pb</span> <span class="x-an">n</span>=<span class="x-av">&quot;02r&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;p</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;seg</span> <span class="x-an">rend</span>=<span class="x-av">&quot;part2&quot;</span><span class="x-t">&gt;</span>…<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;seg</span><span class="x-t">&gt;</span>…<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;/p</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/div</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-2" aria-labelledby="pane-0-2-tab" data-title="@type" hidden>
+
+<p>We distinguish four types of <code>&lt;seg&gt;</code>s:</p>
+<ol>
+<li>regular sentences (without a <code>@type</code> attribute),</li>
+<li>paralipomena (<code>type="paralipomena"</code>),</li>
+<li>open variants (<code>type="alternative"</code>),</li>
+<li>transpositions (<code>type="transposition"</code>).</li>
+</ol>
+<h5>Paralipomena</h5>
+<p>This type of <code>&lt;seg&gt;</code> contains a loose jotting (e.g. on the left hand page). Most loose jottings do not clearly correspond to any particular sentence in the text, and therefore do not need further attributes, <strong>except</strong> if they can be linked to a certain sentence. In that case, they receive the <code>@n</code> attribute of that sentence:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;seg</span> <span class="x-an">type</span>=<span class="x-av">&quot;paralipomena&quot;</span> <span class="x-an">n</span>=<span class="x-av">&quot;MS-UoR-2934,[0034]&quot;</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p>These <code>&lt;seg&gt;</code>s will be included in the Synoptic Sentence View, not declared as "version" of the sentence, but as "loose jotting" pertaining to the sentence:</p>
+<p><a href="../../../wp-content/uploads/2014/05/loose.png"><img class="alignnone size-full wp-image-1202" src="../../../wp-content/uploads/2014/05/loose.png" alt="loose" width="785" height="138" loading="lazy"></a></p>
+<p>When you find a <code>&lt;seg type="paralipomena"&gt;</code> that contains such a draft version of another sentence, please also add a note at the end of the sentence that explains the relation between the two sentences:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;note</span> <span class="x-an">resp</span>=<span class="x-av">&quot;#DVH&quot;</span><span class="x-t">&gt;</span>Draft version of sentence
+<span class="x-t">&lt;ref</span> <span class="x-an">type</span>=<span class="x-av">&quot;sentencelink&quot;</span> <span class="x-an">target</span>=<span class="x-av">&quot;#[0210]&quot;</span><span class="x-t">&gt;</span>0210<span class="x-t">&lt;/ref</span><span class="x-t">&gt;</span>.<span class="x-t">&lt;/note</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p>In this example, the note will say 'Draft version of sentence 0210.', in which the sentence number will link to sentence 0210 thanks to the <code>&lt;ref&gt;</code> element.</p>
+<h5>Open variants</h5>
+<p>In case of an open variant or alternative reading, the inline variant is encoded as a <code>&lt;seg&gt;</code> with a <code>@type</code> attribute <code>"alternative"</code>. The other variant is encoded as an addition with a <code>@type</code> attribute. Both the <code>&lt;seg type="alternative"&gt;</code> and the <code>&lt;add type="alternative"&gt;</code> need an <code>xml:id</code>. For example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<p><a href="../../../wp-content/uploads/2014/09/open.png"><img class="aligncenter wp-image-1355 size-full" src="../../../wp-content/uploads/2014/09/open.png" alt="" width="791" height="115" loading="lazy"></a></pre></p>
+<pre class="code"><code>That is <span class="x-t">&lt;seg</span> <span class="x-an">type</span>=<span class="x-av">&quot;alternative&quot;</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;alt1&quot;</span><span class="x-t">&gt;</span>an easy thing to say<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;add</span> <span class="x-an">place</span>=<span class="x-av">&quot;supralinear&quot;</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;alt2&quot;</span> <span class="x-an">type</span>=<span class="x-av">&quot;alternative&quot;</span><span class="x-t">&gt;</span>soon said<span class="x-t">&lt;/add</span><span class="x-t">&gt;</span>.</code></pre>
+</div>
+</div>
+<h5>Transpositions</h5>
+<p>A transposition takes place when the author indicates that the order of two scraps of text have to switch places. In this case, each 'scrap' will need a <code>@type="transposition"</code> attribute, and a unique <code>@xml:id</code>. For example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<p><a href="../../../wp-content/uploads/2014/09/transp.png"><img class="aligncenter wp-image-1363 size-full" src="../../../wp-content/uploads/2014/09/transp.png" alt="" width="659" height="132" loading="lazy"></a></pre></p>
+<pre class="code"><code><span class="x-t">&lt;seg</span> <span class="x-an">type</span>=<span class="x-av">&quot;transposition&quot;</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;trans1&quot;</span><span class="x-t">&gt;</span>It is<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;seg</span> <span class="x-an">type</span>=<span class="x-av">&quot;transposition&quot;</span> <span class="x-an">xml:id</span>=<span class="x-av">&quot;trans2&quot;</span><span class="x-t">&gt;</span>perhaps<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span> something breaking,</code></pre>
+</div>
+</div>
+<p>Don't be alarmed if the transposition is not immediately visualized: this visualization will only occur when we have declared the <code>@xml:id</code>s for transposition in the header. For example:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;listTranspose</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;transpose</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;ptr</span> <span class="x-an">target</span>=<span class="x-av">&quot;#trans2&quot;</span><span class="x-t">/&gt;</span>
+        <span class="x-t">&lt;ptr</span> <span class="x-an">target</span>=<span class="x-av">&quot;#trans1&quot;</span><span class="x-t">/&gt;</span>
+    <span class="x-t">&lt;/transpose</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/listTranspose</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+
+</div>
+<div class="tab-pane" role="tabpanel" id="pane-0-3" aria-labelledby="pane-0-3-tab" data-title="@version" hidden>
+
+<p>If a document contains more than one occurrence of a sentence (e.g. there are two occurrences of sentence <code>[0127]</code>), these will be ordered in the Synoptic Sentence View following their documentary order. A version of sentence <code>[0127]</code> on page <code>49v</code> will be placed before a version on page <code>50r</code>. If this order in your opinion does not match the order in which they were chronologically written, you can add a <code>@version</code> attribute, making this correct chronological order explicit. The <code>&lt;seg&gt;</code> on page <code>50r</code> would have <code>&lt;seg version="1"&gt;</code> and the <code>&lt;seg&gt;</code> on page <code>49v</code> would have <code>&lt;seg version="2"&gt;</code>:</p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;pb</span> <span class="x-an">n</span>=<span class="x-av">&quot;49v&quot;</span><span class="x-t">/&gt;</span>
+<span class="x-t">&lt;p</span><span class="x-t">&gt;</span>
+        <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;0127&quot;</span> <span class="x-an">version</span>=<span class="x-av">&quot;02&quot;</span><span class="x-t">&gt;</span>A newer version.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/p</span><span class="x-t">&gt;</span>
+
+<span class="x-t">&lt;pb</span> <span class="x-an">n</span>=<span class="x-av">&quot;50r&quot;</span><span class="x-t">/&gt;</span>
+<span class="x-t">&lt;p</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;seg</span> <span class="x-an">n</span>=<span class="x-av">&quot;0127&quot;</span> <span class="x-an">version</span>=<span class="x-av">&quot;01&quot;</span><span class="x-t">&gt;</span>An older version<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/p</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+
+</div>
+</div>
+<hr />
+<h3>Spacing</h3>
+<p>To make all the of the edition's tools and functionalities work properly, we have to follow these rules for spacing within <code>&lt;seg&gt;</code> tags:</p>
+<p><em>1. Please put the spaces in between sentences in between the <code>&lt;seg&gt;</code> tags:</em></p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;seg</span><span class="x-t">&gt;</span>First Sentence.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span> <span class="x-t">&lt;seg</span><span class="x-t">&gt;</span>Second Sentence.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p><em>2. It's OK to take a new line for every <code>&lt;seg&gt;</code>, but please leave a space after every closed <code>&lt;seg&gt;</code>:</em></p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;seg</span><span class="x-t">&gt;</span>First sentence.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span> (&lt;= one space)
+<span class="x-t">&lt;seg</span><span class="x-t">&gt;</span>Second sentence.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p><em>3. When a sentence runs over two pages, this is encoded as such:</em></p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;div</span> <span class="x-an">n</span>=<span class="x-av">&quot;79r&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;seg</span> <span class="x-an">rend</span>=<span class="x-av">&quot;part1&quot;</span><span class="x-t">&gt;</span>First part of sentence, <span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/div</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;div</span> <span class="x-an">n</span>=<span class="x-av">&quot;80r&quot;</span><span class="x-t">&gt;</span>
+    <span class="x-t">&lt;seg</span> <span class="x-an">rend</span>=<span class="x-av">&quot;part2&quot;</span><span class="x-t">&gt;</span>Second part of sentence.<span class="x-t">&lt;/seg</span><span class="x-t">&gt;</span>
+<span class="x-t">&lt;/div</span><span class="x-t">&gt;</span></code></pre>
+</div>
+</div>
+<p>These two <code>&lt;seg&gt;</code>'s will later be turned into one for the Synoptic Sentence View.</p>
+<div class="panel panel-danger">
+<div class="panel-header">
+<p>Important!</p>
+</div>
+<div class="panel-content">
+<p>Please remember to put an extra space after the last word of <code>"part1"</code> (here: 'sentence,'). If you don't, there will be no space between those words in the Synoptic Sentence View.</p>
+</div>
+</div>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../../assets/search-index.js"></script>
+<script src="../../../assets/site.js"></script>
+</body>
+</html>

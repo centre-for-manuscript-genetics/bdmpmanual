@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Things First: Markup · BDMP Encoding Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body data-root="../../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="../../"><span class="brand-mark">&lt;/&gt;</span> BDMP Encoding Manual</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="topnav">Menu</button>
+    <nav id="topnav" class="topnav" aria-label="Main"><a href="../../">Home</a><a href="../" aria-current="true">General Remarks</a><a href="../../the-tags/">The Tags</a><a href="../../more-info/">More Info</a></nav>
+    <div class="search" role="search">
+      <input type="search" id="search" placeholder="Search the manual…" aria-label="Search the manual" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+</header>
+<div class="page with-sidebar">
+  <nav class="sidebar" aria-label="Section"><p class="sidebar-title"><a href="../">General Remarks</a></p><ul><li class="current"><a href="./" aria-current="page">First Things First: Markup</a></li><li><a href="../elements-and-tags/">Elements and Tags</a></li><li><a href="../attributes-and-their-values/">Attributes and Their Values</a></li><li><a href="../special-case-xmlid/">Special Case: @xml:id</a></li><li><a href="../entities/">Entities</a></li><li><a href="../spacing/">Spacing</a></li></ul></nav>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">General Remarks</a></nav>
+    <h1>First Things First: Markup</h1>
+    <div class="content">
+<h3>What is Markup?</h3>
+<p>For a Scholarly Digital Edition such as the <a href="http://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a> (BDMP) to work, the texts in the edition's corpus will need to be computer readable: only then can we take full advantage of all the possibilities the digital medium has to offer. To make our texts computer readable, we transcribe them into a descriptive markup language called XML. So the first thing you will need to know before you can start transcribing manuscripts, really, is what markup is.</p>
+<p><span>As is explained in the <a href="http://www.tei-c.org/index.xml" rel="noopener">Text Encoding Initiative</a>'s '<a href="http://www.tei-c.org/release/doc/tei-p5-doc/en/html/SG.html" rel="noopener">Gentle Introduction to XML</a>’, the concept of electronic markup is derived from a practice dating back to the age of print, in which manuscripts were annotated with instructions for compositors or typists, explaining how the text should be printed or laid out (xxvii). By extension, markup can be regarded as a system that indicates how a text should be presented (or read). We can even go a step further: as James H. Coombs, Allen H. Renear, and Steven J. DeRose already argued in their influential paper '<a href="http://cpe.njit.edu/dlnotes/CIS/CIS732_447/Cis732_6R.pdf" rel="noopener">Markup Systems and the Future of Scholarly Text Processing</a>’ in 1987: 'Whenever an author writes anything, he or she "marks it up"' (934). </span></p>
+<p><span>Because basic writing conventions such as the use of capitals, punctuation, or spacing can all be regarded as the most minimal of layout and reading instructions, markup can be said to form an inextricable part of the writing process itself. But there are of course many different ways to mark up text that go far beyond these basic writing conventions. In their paper, Coombs et al. distinguished six types of markup: punctuational markup, presentational markup, procedural markup, descriptive markup, referential markup, and metamarkup (935-937).</span></p>
+<h5>Punctuational markup</h5>
+<p>Punctuational markup is the type of markup that every writer uses: spaces to separate words from one another, full stops to distinguish between sentences, capitals to mark the beginning of sentences, titles, names, etc. Without punctuational markup, all texts would be written in <strong>scriptio continua</strong> - one long, uninterrupted string of characters.</p>
+<h5>Presentational markup</h5>
+<p>Presentational markup is a similar form of markup that is not applied to the words of the text itself, but to how those words are presented: pagination, indentation, white spaces, heading formats, etc. Markup on the page-level, rather than on the word-level.</p>
+<h5>Procedural markup</h5>
+<p>While punctuational and presentational markup are intended for human readers (to facilitate the reading process), procedural markup is intended for the computer. This type of markup consists of codes that a computer will interpret as formatting <em>instructions</em> (such as: <strong>leave a whitespace here</strong> or <strong>change the font here</strong>). In a WYSIWYG (What You See Is What You Get) input environment like Word, for instance, the codes that make up these instructions are hidden from the human reader’s sight, and translated into presentational markup instead.</p>
+<h5 class="p2">Descriptive markup</h5>
+<p><span>Descriptive markup, then, does not tell the computer <em>what to do</em>, but rather what the text <em>is</em> (such as: <strong>this section of the text is a paragraph</strong>, <strong>this section of the text is a quote</strong>, or <strong>this section of the text is emphasized</strong>). To tell the computer which sections of the text are which, descriptive markup languages use <a href="http://localhost:8888/EncodingManual/?page_id=169" rel="noopener">tags</a> that mark the beginning and ending of each section. For example:</span></p>
+<div class="panel panel-info">
+<div class="panel-content">
+<pre class="code"><code><span class="x-t">&lt;quote</span><span class="x-t">&gt;</span>To be, or not to be: that is the question.<span class="x-t">&lt;/quote</span><span class="x-t">&gt;</span></code></pre>
+<div class="panel-content">
+</div>
+<h5><span><b>Referential Markup and Metamarkup</b></span></h5>
+<p><span>For our purposes, the most important thing about these last two types of markup is that they exist to make the descriptive markup work. As such, they are mainly used as reference points for the computer:  referential markup is used to refer to information that is external to the marked up document, and metamarkup entails a set of instructions that tells the computer what the different elements in the descriptive markup mean, how they can be used, and how they should be formatted.</span></p>
+<p><span>Descriptive markup has two significant advantages over procedural markup. Firstly, it makes formatting a text much easier, because it allows the author to declare how all instances of a specific class of textual elements should be formatted (such as: <strong>indent every paragraph</strong> or <strong>italicize all emphasized text</strong>), and to change those declarations (and thus the text’s formatting) at any point in the writing process. Say we have a text in which book titles and emphasis are both rendered in italics. And say we want to change this, by rendering all the book titles in bold instead. If we used descriptive markup language to encode the text, doing so would be a piece of cake: just go to the metamarkup file that contains the declaration that book titles should be rendered in italics, and change it to bold. If we used procedural markup to encode the text, however, changing the formatting of all the book titles automatically would be impossible. In a Word-file, for instance, we would have to go over every italicized string of characters, determine whether it constitutes a book title or not, and change the formatting accordingly. </span></p>
+<p>The second advantage of descriptive markup languages over procedural markup languages is that identifying the different sections of text adds a layer of 'meaning' to the text that can be recognized, processed, and analyzed by a computer in a way that is impossible with procedural markup. For our descriptive markup language example, it would be relatively easy to produce a graph that displays how often the author used emphasis in her text, and compare her results to that of other authors, for instance. If her text was marked up using procedural markup, on the other hand, this would again be impossible, because there would be no (easy) way to automatically filter all of the book titles out of the graph’s results.</p>
+<a id="Standards" class="anchor"></a>
+<h3 class="p2">Standards for Markup Languages</h3>
+<p>Descriptive Markup Languages come in all shapes and sizes. To encode the quote from Hamlet above, I used a <code>&lt;quote&gt;</code> tag to mark the quote; but if I wanted to, I could just as easily have used a <code>&lt;q&gt;</code> tag instead. As long as you are consistent, you are free to choose your own tags. But the problem is, of course, that if everyone uses their own tag-set to encode their texts, nobody will be able to use and process texts that are encoded by others. To solve this problem, the Text Encoding Initiative developed a standard for encoding texts, using <strong>XML</strong> (eXtensible Markup Language). That is why we use TEI-compliant XML to encode our texts.</p>
+<p>The TEI's goal is to provide an encoding standard that suits the needs of any type of text. As a result, the TEI's tag-set is huge, and its accompanying <a href="http://www.tei-c.org/release/doc/tei-p5-doc/en/html/index.html" rel="noopener">documentation</a> can be daunting. <strong>But no-one needs to use all the tags</strong>. As Lou Burnard explained in his recent monograph <a href="http://books.openedition.org/oep/426" rel="noopener"><em>What is the Text Encoding Initiative</em></a>, deciding which tags your text will need is the first step of any text encoding project (9). Like any type of text, our specific corpus of genetic materials only needs a fraction of the tags that the TEI has to offer. This encoding manual will therefore serve to explain which of the TEI's tags we use at the BDMP, and how; for those who collaborate on one of the BDMP's upcoming modules as well as for those who are interested in our encoding schema in general.</p>
+
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <p>The BDMP Encoding Manual is the encoding resource of the <a href="https://www.beckettarchive.org" rel="noopener">Beckett Digital Manuscript Project</a>, Centre for Manuscript Genetics, University of Antwerp.</p>
+  </div>
+</footer>
+<script src="../../assets/search-index.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
